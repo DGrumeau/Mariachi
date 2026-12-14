@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coming soon!</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 26.5s-9.5-6.2-9.5-13.2A5.6 5.6 0 0 1 16 9.6a5.6 5.6 0 0 1 9.5 3.7c0 7-9.5 13.2-9.5 13.2Z' fill='%23c8a7c7' stroke='%2343353a' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="stage">
+    <div class="illustration-wrap">
+      <img
+        class="illustration"
+        src="assets/illustration.png"
+        width="768"
+        height="1024"
+        alt="Illustration aquarelle d'un pin, deux chaises de jardin, une guirlande lumineuse et une petite grenouille au crépuscule"
+      />
+      <svg class="bulbs-overlay" viewBox="0 0 768 1024" aria-hidden="true">
+        <defs>
+          <radialGradient id="bulb-glow">
+            <stop offset="0%" stop-color="#FFEBA0" stop-opacity="0.7" />
+            <stop offset="45%" stop-color="#FFD470" stop-opacity="0.26" />
+            <stop offset="100%" stop-color="#FFC45E" stop-opacity="0" />
+          </radialGradient>
+        </defs>
+        <circle class="bulb bulb-1" cx="416" cy="393" r="30" fill="url(#bulb-glow)" />
+        <circle class="bulb bulb-2" cx="475" cy="397" r="30" fill="url(#bulb-glow)" />
+        <circle class="bulb bulb-3" cx="530" cy="395" r="30" fill="url(#bulb-glow)" />
+        <circle class="bulb bulb-4" cx="580" cy="388" r="30" fill="url(#bulb-glow)" />
+        <circle class="bulb bulb-5" cx="626" cy="378" r="32" fill="url(#bulb-glow)" />
+      </svg>
+    </div>
+
+    <h1 class="coming-soon">Coming soon!</h1>
+  </main>
+</body>
+</html>
